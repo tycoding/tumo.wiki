@@ -38,3 +38,9 @@ CREATE DATABASE IF NOT EXISTS tumo DEFAULT CHARSET utf8 COLLATE utf8_general_ci;
 mvn package
 ```
 
+此时项目`target`目录下生成`tumo-0.0.1-SNAPSHOT.jar`（重命名为`tumo.jar`）。将这个jar文件丢到服务器的任意位置，使用如下命令启动项目
+
+```
+java -jar tumo.jar &
+```
+
