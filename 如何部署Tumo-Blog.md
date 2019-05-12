@@ -32,12 +32,9 @@ CREATE DATABASE IF NOT EXISTS tumo DEFAULT CHARSET utf8 COLLATE utf8_general_ci;
 
 # 如何部署Tumo Blog
 
-想要把Tumo Blog项目部署到云服务器上，我这里暂时先提供一种通俗的方式：把Tumo Blog项目打包成war包，然后丢到tomcat服务器下。
-
-运行：
+这里提供一个简单的部署方式，因为SpringBoot内置Tomcat，所以将项目打包为jar即可：
 
 ```
-mvn clean package -Dmaven.test.skip=true
+mvn package
 ```
-
 
